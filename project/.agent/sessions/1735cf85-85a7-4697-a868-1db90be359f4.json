@@ -1,0 +1,19 @@
+[
+  {
+    "role": "user",
+    "content": "Search the web for FlashAttention"
+  },
+  {
+    "role": "assistant",
+    "content": ""
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_THUelXcade1AsrCuZrnZHv5h",
+    "content": "{\"content\": [{\"title\": \"FlashAttention: Fast and Memory-Efficient Exact Attention with IO ...\", \"link\": \"https://arxiv.org/abs/2205.14135\", \"snippet\": \"We propose FlashAttention, an IO-aware exact attention algorithm that uses tiling to reduce the number of memory reads/writes between GPU high bandwidth memory ...\"}, {\"title\": \"GitHub - Dao-AILab/flash-attention: Fast and memory-efficient exact ...\", \"link\": \"https://github.com/dao-ailab/flash-attention\", \"snippet\": \"This repository provides the official implementation of FlashAttention and FlashAttention-2 from the following papers. FlashAttention: Fast and ...\"}, {\"title\": \"FlashAttention-3: Fast and Accurate Attention with Asynchrony and ...\", \"link\": \"https://tridao.me/blog/2024/flash3/\", \"snippet\": \"FlashAttention is an algorithm that reorders the attention computation and leverages tiling and recomputation to significantly speed it up and ...\"}, {\"title\": \"Flash Attention - MLOps Dictionary - Hopsworks\", \"link\": \"https://www.hopsworks.ai/dictionary/flash-attention\", \"snippet\": \"Flash Attention is a method to improve the efficiency of transformer models, in particular large language models (LLMs), helping reduce both model training ...\"}, {\"title\": \"Lecture 80: How FlashAttention 4 Works - YouTube\", \"link\": \"https://www.youtube.com/watch?v=VPslgC9piIw\", \"snippet\": \"The following blog: https://modal.com/blog/reverse-engineer-flash-attention ... Lecture 80: How FlashAttention 4 Works. 8K views \\u00b7 8 months ago\"}]}"
+  },
+  {
+    "role": "assistant",
+    "content": null
+  }
+]

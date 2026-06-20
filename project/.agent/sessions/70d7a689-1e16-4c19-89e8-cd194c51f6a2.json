@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "--tui"
+  },
+  {
+    "role": "assistant",
+    "content": "It seems like you've entered a command or syntax that doesn't apply to my functionalities. How may I assist you today? If you have any questions or need research assistance, feel free to let me know!"
+  }
+]

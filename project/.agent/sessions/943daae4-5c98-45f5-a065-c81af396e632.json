@@ -1,0 +1,29 @@
+[
+  {
+    "role": "user",
+    "content": "Find papers about FlashAttention"
+  },
+  {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+      {
+        "id": "call_OrsKhSITsAZ46bXDXFkCHCsC",
+        "type": "function",
+        "function": {
+          "name": "paper_search",
+          "arguments": "{\"query\":\"FlashAttention\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "call_OrsKhSITsAZ46bXDXFkCHCsC",
+    "content": "{\"content\": [{\"id\": null, \"title\": \"FlashAttention: Fast and Memory-Efficient Exact Attention with\\n  IO-Awareness\", \"authors\": null}, {\"id\": null, \"title\": \"FlashAttention-2: Faster Attention with Better Parallelism and Work\\n  Partitioning\", \"authors\": null}, {\"id\": null, \"title\": \"FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling\", \"authors\": null}, {\"id\": null, \"title\": \"FlashAttention-3: Fast and Accurate Attention with Asynchrony and\\n  Low-precision\", \"authors\": null}, {\"id\": null, \"title\": \"FlashMask: Efficient and Rich Mask Extension of FlashAttention\", \"authors\": null}]}"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are some papers related to FlashAttention:\n\n1. **FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness**\n   \n2. **FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning**\n\n3. **FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling**\n   \n4. **FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision**\n\n5. **FlashMask: Efficient and Rich Mask Extension of FlashAttention**\n\nLet me know if you need more information about any specific paper!"
+  }
+]
